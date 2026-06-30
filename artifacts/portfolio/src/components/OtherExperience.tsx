@@ -8,6 +8,11 @@ export default function OtherExperience() {
       desc: "전문기술분야 멘토단(개발부문)"
     },
     {
+      period: "2017–2019",
+      title: "팀노바 3기 전 교육과정 수료",
+      desc: "실무형 개발 교육과정 수료"
+    },
+    {
       period: "2017.05",
       title: "정보처리기사 취득",
       desc: ""
@@ -16,6 +21,11 @@ export default function OtherExperience() {
       period: "2017.02",
       title: "컴퓨터공학사 학사 학위 취득",
       desc: "학점은행제 및 독학사 병행, 군 복무 중 취득"
+    },
+    {
+      period: "2009–2016",
+      title: "제13특수임무여단 복무",
+      desc: "특수전 정보작전 부사관, UN 동명 8진 파병, 7년차 중사 전역"
     }
   ];
 
@@ -28,10 +38,11 @@ export default function OtherExperience() {
           viewport={{ once: true, margin: "-100px" }}
           className="mb-12 text-center"
         >
-          <h2 className="text-2xl font-bold text-white">Other Credentials</h2>
+          <p className="text-primary font-mono text-sm mb-3">small shells</p>
+          <h2 className="text-2xl font-bold text-white">주머니 속 작은 조개들</h2>
         </motion.div>
 
-        <div className="flex flex-col md:flex-row gap-6 justify-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 justify-center">
           {items.map((item, index) => (
             <motion.div
               key={index}

@@ -9,9 +9,10 @@ export default function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-5xl font-black text-white mb-6">Let's Build.</h2>
+          <h2 className="text-5xl font-black text-white mb-6">같이 만들어볼까요.</h2>
           <p className="text-muted-foreground text-lg mb-12">
-            단순한 개발을 넘어, 문제를 해결하고 가치를 만드는 여정에 함께할 팀을 찾습니다.
+            큰 파도 같은 문제도 천천히 보면 길이 보입니다. 제품, 자동화, 교육이 필요한 자리라면
+            조용하지만 오래 가는 방식으로 함께하겠습니다.
           </p>
           
           <div className="flex flex-col md:flex-row items-center justify-center gap-8 text-white font-mono text-sm md:text-base">
@@ -43,7 +44,7 @@ export default function Contact() {
           viewport={{ once: true }}
         >
           <span>© 2026 LEE SANGYEOP</span>
-          <span>CRAFTSMAN & ENGINEER</span>
+          <span>CALM BUILDER BY THE SEA</span>
         </motion.div>
       </div>
     </section>

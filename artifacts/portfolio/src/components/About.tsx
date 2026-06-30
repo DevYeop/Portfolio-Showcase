@@ -2,10 +2,10 @@ import { motion } from "framer-motion";
 
 export default function About() {
   const skills = [
-    "AI/LLM (OpenAI, Claude, Codex)",
-    "Next.js", "React", "Node.js", "TypeScript", "Python", 
-    "Google Apps Script", "Drizzle ORM", "PostgreSQL", 
-    "SEO", "Chatbot Development", "QA Automation"
+    "OpenAI API", "Codex", "Claude", "Cursor",
+    "Next.js", "React", "Node.js", "TypeScript", "Python",
+    "Google Sheets API", "Google Apps Script", "PostgreSQL",
+    "SEO", "Chatbot Engine", "QA Automation", "Curriculum Design"
   ];
 
   return (
@@ -19,11 +19,12 @@ export default function About() {
             viewport={{ once: true, margin: "-100px" }}
             className="space-y-4"
           >
-            <h2 className="text-3xl font-bold text-white">정밀함과 실행력</h2>
+            <h2 className="text-3xl font-bold text-white">잔잔하지만 끝까지 가는 힘</h2>
             <p className="text-muted-foreground leading-relaxed">
               제13특수임무여단에서 7년간 복무하며 UN 평화유지군 파병을 완수했습니다. 
-              극도의 압박 속에서 임무를 수행하던 경험은, 이제 복잡한 기술적 문제를 해결하고 
-              안정적인 아키텍처를 설계하는 엔지니어링의 기반이 되었습니다.
+              극도의 압박 속에서 임무를 수행하던 경험은, 이제 복잡한 기술적 문제를 빠르게 구조화하고
+              끝까지 실행하는 엔지니어링의 기반이 되었습니다. 겉으로는 조용해 보여도, 안쪽에서는
+              제품 개발, 운영 자동화, 교육 커리큘럼 설계가 차분하게 맞물리도록 설계합니다.
             </p>
           </motion.div>
 
@@ -35,7 +36,7 @@ export default function About() {
             className="p-6 border border-border bg-background/50 rounded-lg relative overflow-hidden group"
           >
             <div className="absolute inset-0 bg-primary/5 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out" />
-            <h3 className="font-mono text-primary text-sm mb-4">MILITARY RECORD</h3>
+            <h3 className="font-mono text-primary text-sm mb-4">DEEP SEA RECORD</h3>
             <ul className="space-y-2 text-sm text-foreground/80 font-mono">
               <li>{">"} 제13특수임무여단 복무</li>
               <li>{">"} 특수전 정보작전 부사관</li>
@@ -51,7 +52,7 @@ export default function About() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
           >
-            <h3 className="text-xl font-bold text-white mb-6">Technical Arsenal</h3>
+            <h3 className="text-xl font-bold text-white mb-6">작은 도구함</h3>
             <div className="flex flex-wrap gap-3">
               {skills.map((skill, index) => (
                 <motion.span
@@ -77,11 +78,19 @@ export default function About() {
           >
             <div>
               <div className="text-2xl font-bold text-white mb-1">10+</div>
-              <div className="text-sm text-muted-foreground">프로덕트 개발 및 운영</div>
+              <div className="text-sm text-muted-foreground">물 위에 띄운 제품들</div>
             </div>
             <div>
               <div className="text-2xl font-bold text-white mb-1">4.8/5.0</div>
-              <div className="text-sm text-muted-foreground">강의 및 멘토링 만족도</div>
+              <div className="text-sm text-muted-foreground">함께 배운 사람들의 만족도</div>
+            </div>
+            <div>
+              <div className="text-2xl font-bold text-white mb-1">7yr</div>
+              <div className="text-sm text-muted-foreground">깊은 물에서도 버틴 경험</div>
+            </div>
+            <div>
+              <div className="text-2xl font-bold text-white mb-1">2021–</div>
+              <div className="text-sm text-muted-foreground">차근차근 이어온 교육</div>
             </div>
           </motion.div>
         </div>
